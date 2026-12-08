@@ -3,6 +3,8 @@
 **Explainable adaptive-facade control: a 3D digital twin, a three-tier controller and a
 physical louvre rig, modelled on the ST Diamond Building in Putrajaya, Malaysia.**
 
+**Recognition:** Champion — ENGINEER & MARVEX Ideas Competition 2026.
+
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs&logoColor=white)
@@ -370,3 +372,4 @@ NeuroSkin is built to make controller behaviour inspectable, not to claim saving
 - [Malaysia Energy Commission Headquarters, HPB Magazine](https://www.hpbmagazine.org/malaysia-energy-commission-headquarters-putrajaya-malaysia/)
 - Tabatabaei Manesh et al. (2025), daylight surrogate method precedent, [doi:10.1016/j.autcon.2025.106474](https://doi.org/10.1016/j.autcon.2025.106474)
 - [pvlib python](https://pvlib-python.readthedocs.io/), [Open-Meteo](https://open-meteo.com/), [MET Malaysia open data](https://data.gov.my/), [Roboflow Workflows](https://inference.roboflow.com/workflows/modes_of_running/)
+
